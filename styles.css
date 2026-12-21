@@ -1,0 +1,15 @@
+body{
+    font-family: Roboto;
+}
+.container, footer{
+    background-color: #1F2937;
+}
+.logo{
+    font-size: 25px;
+    color: #F9faf8;
+}
+.main-text{
+    font-size: 48px;
+    color: #F9faf8;
+    font-weight: 900;
+}
